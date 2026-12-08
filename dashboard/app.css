@@ -90,7 +90,7 @@ table.board { width: 100%; border-collapse: collapse; margin-top: 14px; backgrou
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .card h3 { margin: 0 0 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); }
 .card .big { font-size: 21px; font-family: var(--mono); }
-.bar-row { display: grid; grid-template-columns: 168px 1fr 74px; gap: 10px; align-items: center; margin: 7px 0; font-size: 13px; }
+.bar-row { display: grid; grid-template-columns: 200px 1fr 110px; gap: 10px; align-items: center; margin: 7px 0; font-size: 13px; }
 .bar-row .lab { color: var(--dim); }
 .bar { height: 8px; background: var(--panel-2); border-radius: 4px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--teal); }

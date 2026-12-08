@@ -180,7 +180,7 @@ function detailView(slug) {
   <div class="card">
     <h3>How the model gets there</h3>
     ${bar('TVL base', r.tvl_usd, full(r.tvl_usd), Math.max(...R.rows.map((x) => x.tvl_usd)))}
-    ${bar(`Peer multiple (${esc(r.category ?? 'all')})`, r.peer_multiple, r.peer_count >= 3 ? `${r.peer_multiple.toFixed(2)}× from ${r.peer_count} live peers` : `${r.peer_multiple.toFixed(2)}× overall median`, 1.3)}
+    ${bar(`Peer multiple (${esc(r.category ?? 'all')})`, r.peer_multiple, `${r.peer_multiple.toFixed(2)}×`, 1.3)}
     ${bar('Growth (7d TVL)', r.growth_multiplier, `${r.growth_multiplier.toFixed(2)}×`, 1.7)}
     ${bar('Maturity (age, tokenless)', r.maturity_multiplier, `${r.maturity_multiplier.toFixed(2)}×`, 1.1)}
     ${bar('Breadth (chains)', r.breadth_multiplier, `${r.breadth_multiplier.toFixed(2)}×`, 1.25)}
